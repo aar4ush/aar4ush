@@ -22,11 +22,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aar4ush&theme=radical" width="48%" alt="Top languages"/>
 </p>
 
-## 🔥 GitHub Stars:
-<p align="center">
-  <img src="https://img.shields.io/github/stars/aar4ush/aar4ush" alt="Total Stars"/>
-</p>
-
 ## 🐍 My Contributions 🐍
 
 <div align="center">
@@ -106,7 +101,7 @@
 
   <!-- DevOps & Tools -->
   <a href="https://aws.amazon.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
+    <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" height="40"/>
   </a>
   <a href="https://www.heroku.com/" target="_blank">
     <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="Heroku" width="40" height="40"/>
