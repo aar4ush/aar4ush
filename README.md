@@ -17,13 +17,10 @@
 # 📊 GitHub Stats:
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aar4ush&show_icons=true&theme=radical" width="48%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aar4ush&theme=radical" width="48%" alt="GitHub stats"/>
   <img src="https://streak-stats.demolab.com/?user=aar4ush&theme=radical" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aar4ush&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" width=48%/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aar4ush&theme=radical" width="48%" alt="Top languages"/>
 </p>
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=aar4ush&limit=5&theme=radical&combine_all_yearly_contributions=true)
 
 ## 🔥 GitHub Stars:
 <p align="center">
